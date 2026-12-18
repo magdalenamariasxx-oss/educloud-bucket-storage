@@ -2,10 +2,12 @@ import { createClient } from '@supabase/supabase-js';
 import './style.css';
 
 const app = document.querySelector('#app');
-const env = import.meta.env;
-const url = env.VITE_SUPABASE_URL;
-const key = env.VITE_SUPABASE_ANON_KEY;
+
+const url = import.meta.env.SUPABASE_URL;
+const key = import.meta.env.SUPABASE_ANON_KEY;
+
 const supabase = (url && key) ? createClient(url, key) : null;
+
 const defaultBuckets = [
   ['bucket-akademik','Akademik'],['bucket-dosen','Dosen'],['bucket-materi','Materi'],
   ['bucket-administrasi','Administrasi'],['bucket-arsip','Arsip']
