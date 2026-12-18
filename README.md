@@ -14,8 +14,8 @@ Aplikasi web Bucket Storage untuk UAS Cloud Computing. Frontend Vite/JavaScript,
 2. Buka SQL Editor, jalankan semua isi `supabase/schema.sql`.
 3. Salin Project URL dan anon/public key dari Project Settings > API.
 4. Di Vercel Project Settings > Environment Variables, buat:
-   - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY`
+   - `SUPABASE_URL`
+   - `SUPABASE_ANON_KEY`
 5. Redeploy project.
 
 ## Lokal
