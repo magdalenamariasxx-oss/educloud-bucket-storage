@@ -1,25 +1,48 @@
-# EduCloud - Bucket Storage
 
-Aplikasi web Bucket Storage untuk UAS Cloud Computing. Frontend Vite/JavaScript, deployment Vercel, database dan object storage Supabase.
+# EduCloud Bucket Storage
 
-## Isi project
-- 5 bucket awal: Akademik, Dosen, Materi, Administrasi, Arsip
-- Tambah bucket dan folder
-- Upload banyak file (maksimum 4 MB per file pada demo ini)
-- Cari file berdasarkan nama
-- Unduh dan hapus file
+Aplikasi penyimpanan file akademik berbasis web menggunakan Supabase Storage.
 
-## Persiapan
-1. Buat project Supabase.
-2. Buka SQL Editor, jalankan semua isi `supabase/schema.sql`.
-3. Salin Project URL dan anon/public key dari Project Settings > API.
-4. Di Vercel Project Settings > Environment Variables, buat:
-   - `SUPABASE_URL`
-   - `SUPABASE_ANON_KEY`
-5. Redeploy project.
+## Teknologi
+- Vite
+- JavaScript
+- Supabase Database
+- Supabase Storage
+- Vercel
 
-## Lokal
-`npm install` lalu `npm run dev`.
+## Environment Variables
 
-## Catatan keamanan
-Versi tugas ini memakai kebijakan demo publik tanpa login agar mudah diuji. Jangan unggah dokumen pribadi/rahasia. Siapa pun yang mengetahui URL dapat mengelola data demo.
+Tambahkan dua environment variables berikut di Vercel:
+
+- `SUPABASE_URL`
+- `SUPABASE_ANON_KEY`
+
+Gunakan URL dan Publishable Key dari project Supabase yang sama.
+
+## Menjalankan Project
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Jalankan aplikasi:
+
+```bash
+npm run dev
+```
+
+Build aplikasi:
+
+```bash
+npm run build
+```
+
+## Fitur
+- 5 bucket akademik
+- Struktur folder
+- Upload file
+- Pencarian nama file
+- Penyimpanan menggunakan Supabase Storage
+- Deployment melalui Vercel
