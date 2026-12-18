@@ -1,4 +1,3 @@
-
 import { defineConfig, loadEnv } from 'vite';
 
 export default defineConfig(({ mode }) => {
@@ -9,8 +8,8 @@ export default defineConfig(({ mode }) => {
 
   return {
     define: {
-      'import.meta.env.VITE_SUPABASE_URL': JSON.stringify(url),
-      'import.meta.env.VITE_SUPABASE_ANON_KEY': JSON.stringify(key)
+      'import.meta.env.SUPABASE_URL': JSON.stringify(url),
+      'import.meta.env.SUPABASE_ANON_KEY': JSON.stringify(key)
     }
   };
 });
